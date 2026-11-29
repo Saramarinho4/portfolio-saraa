@@ -1,226 +1,349 @@
 <!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#F7F3F1" />
-    <title>Sara Marinho ✦ Designer &amp; Desenvolvedora</title>
-    <meta name="description" content="Sara Marinho, designer e desenvolvedora. Sites, apps, lojas Nuvemshop e catálogos com a sua cara, pela Astera." />
-    <link rel="icon" type="image/png" href="astera-a.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap"
-    />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <a class="skip" href="#main" data-i18n="a.skip">Ir para o conteúdo</a>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Astera ✦ Estúdio de soluções digitais</title>
+  <meta name="description" content="A Astera é um estúdio independente de soluções digitais, 100% online. Sites, lojas virtuais, catálogos, identidade visual, sistemas e artes sob medida, do layout ao código." />
+  <meta name="theme-color" content="#0A0A0A" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Astera ✦ Estúdio de soluções digitais" />
+  <meta property="og:description" content="Sites, lojas, catálogos, identidade visual, sistemas e artes sob medida, do layout ao código." />
+  <meta property="og:image" content="https://saramarinho4.github.io/portfolio-saraa/img/og-astera.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+  <link rel="apple-touch-icon" href="img/astera-a.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="a.skip">Ir para o conteúdo</a>
 
-    <header class="top" id="top">
-      <div class="wrapper top__in">
-        <a class="mark" href="#top"><span class="mark__logo" aria-hidden="true"></span>Astera</a>
-        <button class="menubtn" type="button" aria-expanded="false" aria-controls="panel"><i aria-hidden="true"></i><span data-i18n="menu">Menu</span></button>
-        <div class="panel" id="panel">
-          <nav aria-label="Seções" data-i18n-attr="aria-label:a.sections">
-            <ul class="navlinks">
-              <li><a href="#projetos" data-i18n="nav.projetos">Projetos</a></li>
-              <li><a href="#sobre" data-i18n="nav.sobre">Sobre</a></li>
-              <li><a href="#contato" data-i18n="nav.contato">Contato</a></li>
-            </ul>
-          </nav>
-          <div class="tools">
-            <ul class="icons">
-              <li><a href="mailto:suport0astera.store@gmail.com" aria-label="E-mail" data-i18n-attr="aria-label:a.email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></a></li>
-              <li><a data-wa href="https://wa.me/5514988033974?text=Oi%20Sara!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento%20%E2%9C%A6" target="_blank" rel="noopener" aria-label="WhatsApp (abre em nova aba)" data-i18n-attr="aria-label:a.wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9.2 8.6c0 3 2.5 6 5.8 6.4l1-1.3-1.8-1-.8.8c-1.1-.4-2-1.3-2.5-2.4l.8-.8-.9-1.8-1.3.9"/></svg></a></li>
-              <li><a href="https://instagram.com/astera.cco" target="_blank" rel="noopener" aria-label="Instagram @astera.cco (abre em nova aba)" data-i18n-attr="aria-label:a.ig"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r=".6"/></svg></a></li>
-            </ul>
-            <div class="lang" role="group" aria-label="Idioma" data-i18n-attr="aria-label:a.lang">
-              <button type="button" data-lang="pt" lang="pt-BR" aria-label="Português" aria-pressed="true">PT</button><span aria-hidden="true">·</span><button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button><span aria-hidden="true">·</span><button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="false">ES</button>
-            </div>
-          </div>
+  <header class="top" id="top">
+    <div class="wrap top__in">
+      <a class="brand" href="#top" aria-label="Astera, início" data-i18n-attr="aria-label:a.home">
+        <img src="img/astera-a.png" width="16" height="32" alt="" /><span>Astera</span><span class="brand__star" aria-hidden="true">✦</span>
+      </a>
+      <button class="menubtn" type="button" aria-expanded="false" aria-controls="panel"><span class="menubtn__icon" aria-hidden="true"><i></i><i></i></span><span data-i18n="menu">Menu</span></button>
+      <div class="panel" id="panel">
+        <nav aria-label="Seções" data-i18n-attr="aria-label:a.sections">
+          <ul class="nav">
+            <li><a href="#sobre" data-i18n="nav.sobre">Sobre</a></li>
+            <li><a href="#servicos" data-i18n="nav.servicos">Serviços</a></li>
+            <li><a href="#projetos" data-i18n="nav.projetos">Projetos</a></li>
+            <li><a href="#atendimento" data-i18n="nav.atendimento">Atendimento</a></li>
+            <li><a href="#parcerias" data-i18n="nav.parcerias">Parcerias</a></li>
+            <li><a href="#contato" data-i18n="nav.contato">Contato</a></li>
+          </ul>
+        </nav>
+        <div class="lang" role="group" aria-label="Idioma" data-i18n-attr="aria-label:a.lang">
+          <button type="button" data-lang="pt" lang="pt-BR" aria-pressed="true" aria-label="Português">PT</button>
+          <button type="button" data-lang="en" lang="en" aria-pressed="false" aria-label="English">EN</button>
+          <button type="button" data-lang="es" lang="es" aria-pressed="false" aria-label="Español">ES</button>
         </div>
       </div>
-    </header>
+    </div>
+  </header>
 
-    <main id="main">
-      <section class="hero">
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero__in">
         <div class="hero__text">
-          <p class="label"><span class="spark star" aria-hidden="true"></span><span data-i18n="hero.label">Designer &amp; desenvolvedora</span></p>
-          <h1 class="h1" data-i18n-html="hero.h1">Sites, apps e lojas com a <em>sua</em> cara.</h1>
-          <p class="lede" data-i18n="hero.sub">Crio presença digital bonita, funcional e com personalidade, do layout ao código.</p>
+          <p class="eyebrow"><span aria-hidden="true">✦</span> <span data-i18n="hero.eyebrow">Estúdio de soluções digitais</span></p>
+          <h1 class="h1" data-i18n-html="hero.h1">Soluções digitais sob medida, <em>do layout ao código.</em></h1>
+          <p class="lede" data-i18n="hero.lede">A Astera cria sites, lojas, catálogos, identidades visuais e sistemas para marcas que querem vender mais, com design personalizado e tecnologia que funciona.</p>
           <div class="btns">
-            <a class="btn btn--solid" href="#projetos" data-i18n="hero.cta">Ver projetos</a>
-            <a class="btn" data-wa href="https://wa.me/5514988033974?text=Oi%20Sara!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento%20%E2%9C%A6" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn btn--solid" href="#projetos" data-i18n="hero.cta1">Ver projetos</a>
+            <a class="btn" data-wa href="https://wa.me/5514988033974?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Astera%20%E2%9C%A6" target="_blank" rel="noopener" data-i18n="hero.cta2">Falar no WhatsApp</a>
           </div>
-          <p class="small" data-i18n-html="hero.small">Disponível para projetos <span class="star">✦</span> Atendimento online · Brasil e exterior</p>
-        </div>
-
-        <div class="hero__art">
-          <i class="spark s1" aria-hidden="true"></i>
-          <i class="spark s2" aria-hidden="true"></i>
-          <i class="spark s3" aria-hidden="true"></i>
-          <i class="spark s4" aria-hidden="true"></i>
-          <i class="spark s5" aria-hidden="true"></i>
-          <div class="hero__arch">
-            <div class="hero__mark" role="img" aria-label="Logo da Sara: letra A com uma estrela de quatro pontas" data-i18n-attr="aria-label:alt.logo"></div>
-          </div>
-          <svg class="hero__badge" viewBox="0 0 200 200" aria-hidden="true">
-            <defs><path id="ring" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0" /></defs>
-            <text><textPath href="#ring" textLength="498" lengthAdjust="spacing" data-i18n="badge">ASTERA ✦ DESIGN COM A SUA CARA ✦</textPath></text>
-          </svg>
-        </div>
-      </section>
-
-      <div class="band" aria-label="sites, apps, catálogos, lojas Nuvemshop, portfólios, social media, link na bio, design de logo" data-i18n-attr="aria-label:marquee">
-        <div class="band__track">
-          <div class="band__row"><span data-i18n="m.sites">sites</span><b></b><span>apps</span><b></b><span data-i18n="m.catalogos">catálogos</span><b></b><span data-i18n="m.lojas">lojas Nuvemshop</span><b></b><span data-i18n="m.portfolios">portfólios</span><b></b><span data-i18n="m.social">social media</span><b></b><span data-i18n="m.bio">link na bio</span><b></b><span data-i18n="m.logo">design de logo</span><b></b></div>
-          <div class="band__row" aria-hidden="true"><span data-i18n="m.sites">sites</span><b></b><span>apps</span><b></b><span data-i18n="m.catalogos">catálogos</span><b></b><span data-i18n="m.lojas">lojas Nuvemshop</span><b></b><span data-i18n="m.portfolios">portfólios</span><b></b><span data-i18n="m.social">social media</span><b></b><span data-i18n="m.bio">link na bio</span><b></b><span data-i18n="m.logo">design de logo</span><b></b></div>
-        </div>
-      </div>
-
-      <section class="sec" id="sobre">
-        <div class="wrapper about">
-          <figure class="about__photo reveal">
-            <img src="sara-pb.jpg" width="720" height="900" loading="lazy" alt="Sara em preto e branco" data-i18n-attr="alt:alt.sara" />
-            <i class="spark" aria-hidden="true"></i>
-          </figure>
-          <div class="reveal">
-            <p class="label"><span class="idx">01</span><span data-i18n="sobre.label">Sobre</span></p>
-            <h2 class="h2" style="margin-bottom: clamp(24px, 3vw, 40px)" data-i18n-html="sobre.h2">Prazer, sou a <em>Sara</em>.</h2>
-            <p class="about__p" data-i18n="sobre.p">Sou formada em Análise e Desenvolvimento de Sistemas e apaixonada por criação digital. Desenvolvo sites, aplicativos, lojas e portfólios do zero, do layout ao código, pela Astera, minha marca autoral. Já atendi clientes no Brasil e no exterior.</p>
-            <p class="about__quote"><i class="spark" aria-hidden="true"></i><span data-i18n="about.quote">design com a sua cara</span></p>
-            <ul class="pills">
-              <li class="pill" data-i18n="pill.sites">Sites</li><li class="pill">Apps</li><li class="pill">Nuvemshop</li><li class="pill" data-i18n="pill.conteudo">Conteúdo</li><li class="pill" data-i18n="pill.bio">Link na bio</li><li class="pill" data-i18n="pill.logo">Design de logo</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="sec sec--wine on-wine" id="servicos">
-        <div class="wrapper">
-          <div class="sec__head reveal">
-            <p class="label"><span class="idx">02</span><span data-i18n="serv.label">Serviços</span></p>
-            <h2 class="h2" data-i18n-html="serv.h2">O que eu <em>crio</em> pra você.</h2>
-          </div>
-          <ol class="services reveal">
-            <li><strong data-i18n="s1.t">Sites do zero</strong><span data-i18n="s1.d">Layout e código personalizados</span></li>
-            <li><strong data-i18n="s2.t">Aplicativos</strong><span data-i18n="s2.d">Apps sob medida, do design ao código</span></li>
-            <li><strong data-i18n="s3.t">Lojas na Nuvemshop</strong><span data-i18n="s3.d">Montagem, tema e cadastro de produtos</span></li>
-            <li><strong data-i18n="s4.t">Catálogos digitais</strong><span data-i18n="s4.d">Com pedido direto pelo WhatsApp</span></li>
-            <li><strong data-i18n="s5.t">Portfólio &amp; media kit</strong><span data-i18n="s5.d">Para criadoras de conteúdo e UGC</span></li>
-            <li><strong data-i18n="s6.t">Sites bilíngues</strong><span data-i18n="s6.d">Em português e inglês (PT/EN)</span></li>
-            <li><strong data-i18n="s7.t">Domínio próprio</strong><span data-i18n="s7.d">Configuração do seu endereço</span></li>
-            <li><strong data-i18n="s8.t">Suporte mensal</strong><span data-i18n="s8.d">Atualizações e manutenção</span></li>
-            <li><strong data-i18n="s9.t">Link na bio</strong><span data-i18n="s9.d">Página personalizada com todos os seus links, na cara da sua marca</span></li>
-            <li><strong data-i18n="s10.t">Design de logo</strong><span data-i18n="s10.d">Logo e identidade visual simples, marcantes e com personalidade</span></li>
-          </ol>
-          <p class="strip reveal">
-            <span data-i18n="strip1">Design personalizado</span><i class="spark" aria-hidden="true"></i><span data-i18n="strip2">Prévia grátis antes de fechar</span><i class="spark" aria-hidden="true"></i><span data-i18n="strip3">Integração WhatsApp</span><i class="spark" aria-hidden="true"></i><span data-i18n="strip4">Suporte para dúvidas</span>
-          </p>
-        </div>
-      </section>
-
-      <section class="sec" id="projetos">
-        <div class="wrapper">
-          <div class="sec__head reveal">
-            <p class="label"><span class="idx">03</span><span data-i18n="proj.label">Projetos</span></p>
-            <h2 class="h2" data-i18n-html="proj.h2">Trabalhos <em>recentes</em>.</h2>
-          </div>
-
-          <article class="feature reveal">
-            <div class="cover">
-              <div class="frame">
-                <div class="frame__bar" aria-hidden="true"><span class="frame__dots"><i></i><i></i><i></i></span><span class="frame__url">lartkmcake.co.uk</span></div>
-                <div class="frame__screen"><img src="lart-km-cake.jpg" width="892" height="1185" alt="Site do L'Art KM Cake" data-i18n-attr="alt:alt.lart" /></div>
-              </div>
-            </div>
-            <div class="feature__body">
-              <p class="label"><span class="idx">01</span><span data-i18n="feat.label">Case em destaque</span></p>
-              <h3>L'Art KM Cake</h3>
-              <p class="feature__lead" data-i18n="feat.lead">Ateliê de bolos artísticos em South London (UK).</p>
-              <dl>
-                <dt data-i18n="feat.dt1">Conceito</dt>
-                <dd data-i18n="feat.dd1">Deixar os bolos em primeiro plano, com navegação simples em português e inglês.</dd>
-                <dt data-i18n="feat.dt2">Criação</dt>
-                <dd data-i18n="feat.dd2">Troca PT/EN, galeria e depoimentos, 12 serviços organizados, encomenda direta por WhatsApp, políticas nos dois idiomas, layout responsivo e domínio próprio.</dd>
-              </dl>
-              <a class="btn btn--solid" href="https://lartkmcake.co.uk/" target="_blank" rel="noopener" data-i18n="feat.cta">Ver o site ↗</a>
-            </div>
-          </article>
-
-          <h3 class="sub-h"><span data-i18n="proj.more">Mais projetos</span></h3>
-          <div class="grid" id="grid"></div>
-
-          <h3 class="sub-h"><span data-i18n="proj.soon">Em breve</span><i class="spark" aria-hidden="true"></i></h3>
-          <div class="soon-grid" id="soon"></div>
-        </div>
-      </section>
-
-      <section class="sec sec--tint" id="processo">
-        <div class="wrapper">
-          <div class="sec__head reveal">
-            <p class="label"><span class="idx">04</span><span data-i18n="proc.label">Processo</span></p>
-            <h2 class="h2" data-i18n-html="proc.h2">Do primeiro oi ao site <em>no ar</em>.</h2>
-          </div>
-          <ol class="steps reveal">
-            <li><b>01</b><strong data-i18n="p1.t">Conversa</strong><span data-i18n="p1.d">Entendo sua marca e seus objetivos.</span></li>
-            <li><b>02</b><strong data-i18n="p2.t">Prévia grátis</strong><span data-i18n="p2.d">Você vê a ideia antes de fechar.</span></li>
-            <li><b>03</b><strong data-i18n="p3.t">Criação</strong><span data-i18n="p3.d">Design e código com a sua cara.</span></li>
-            <li><b>04</b><strong data-i18n="p4.t">Ajustes</strong><span data-i18n="p4.d">Refinamos juntos cada detalhe.</span></li>
-            <li><b>05</b><strong data-i18n="p5.t">No ar + suporte</strong><span data-i18n="p5.d">Publicação e acompanhamento.</span></li>
-          </ol>
-        </div>
-      </section>
-
-      <section class="sec" id="ferramentas">
-        <div class="wrapper">
-          <div class="sec__head reveal">
-            <p class="label"><span class="idx">05</span><span data-i18n="tools.label">Ferramentas</span></p>
-            <h2 class="h2" data-i18n-html="tools.h2">Com o que eu <em>trabalho</em>.</h2>
-          </div>
-          <ul class="cloud reveal">
-            <li>Canva</li><li>Figma</li><li>Photoshop</li><li>CapCut</li><li>Nuvemshop</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>Java</li><li>Git &amp; GitHub</li><li>VS Code</li><li>GitHub Pages</li><li>Google Sheets</li>
+          <ul class="hero__facts">
+            <li data-i18n="hero.f1">100% online</li>
+            <li data-i18n="hero.f2">Brasil e exterior</li>
+            <li data-i18n="hero.f3">Design sob medida</li>
           </ul>
         </div>
-      </section>
-
-      <section class="sec sec--tint" id="depoimentos">
-        <div class="wrapper">
-          <div class="sec__head reveal">
-            <p class="label"><span class="idx">06</span><span data-i18n="dep.label">Depoimentos</span></p>
-            <h2 class="h2" data-i18n-html="dep.h2">Quem já <em>criou</em> comigo.</h2>
-          </div>
-          <div class="quotes">
-            <figure class="quote reveal"><blockquote data-i18n="q1">Que perfeitooooo! Eu ameii! E se eu te falar que ficou do jeito que imaginei, com tons de rosas e delicadinhoo.</blockquote><figcaption data-i18n="dep.who">Cliente Astera</figcaption></figure>
-            <figure class="quote reveal"><blockquote data-i18n="q2">Trabalho impecável, muito atenciosa e profissional. Recomendo demais!</blockquote><figcaption data-i18n="dep.who">Cliente Astera</figcaption></figure>
-            <figure class="quote reveal"><blockquote data-i18n="q3">Superou todas as minhas expectativas! Tudo ficou lindo e organizado.</blockquote><figcaption data-i18n="dep.who">Cliente Astera</figcaption></figure>
-          </div>
+        <div class="hero__art" aria-hidden="true">
+          <div class="hero__mark"><img src="img/astera-a-branco.png" width="508" height="1024" alt="" /></div>
+          <p class="hero__caption">Astera ✦</p>
         </div>
-      </section>
-
-      <section class="sec sec--wine on-wine contact" id="contato">
-        <div class="wrapper">
-          <p class="label reveal"><span class="idx">07</span><span data-i18n="cont.label">Contato</span></p>
-          <h2 class="contact__h reveal" data-i18n-html="cont.h2">Vamos criar algo <em>juntas</em>?</h2>
-          <p class="contact__p reveal" data-i18n="cont.p">Tem uma ideia em mente? Vamos transformar em algo com a sua cara.</p>
-          <div class="btns reveal">
-            <a class="btn btn--solid" data-wa href="https://wa.me/5514988033974?text=Oi%20Sara!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento%20%E2%9C%A6" target="_blank" rel="noopener">WhatsApp</a>
-            <a class="btn" href="mailto:suport0astera.store@gmail.com" data-i18n="cont.email">E-mail</a>
-            <a class="btn" href="https://instagram.com/astera.cco" target="_blank" rel="noopener">@astera.cco</a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="foot on-wine">
-      <div class="wrapper foot__in">
-        <p><b>Astera <span class="star">✦</span></b> <span data-i18n="foot">© 2026 · Desenvolvido por Astera</span></p>
-        <a href="#top" aria-label="Voltar ao topo" data-i18n-attr="aria-label:a.top">↑</a>
       </div>
-    </footer>
+    </section>
 
-    <script src="script.js"></script>
-  </body>
+    <div class="band" aria-hidden="true">
+      <div class="band__track">
+        <div class="band__row"><span data-i18n="m1">Sites</span><b>✦</b><span data-i18n="m2">Lojas virtuais</span><b>✦</b><span data-i18n="m3">Catálogos</span><b>✦</b><span data-i18n="m4">Identidade visual</span><b>✦</b><span data-i18n="m5">Sistemas</span><b>✦</b><span data-i18n="m6">Automações</span><b>✦</b><span data-i18n="m7">Artes</span><b>✦</b></div>
+        <div class="band__row"><span data-i18n="m1">Sites</span><b>✦</b><span data-i18n="m2">Lojas virtuais</span><b>✦</b><span data-i18n="m3">Catálogos</span><b>✦</b><span data-i18n="m4">Identidade visual</span><b>✦</b><span data-i18n="m5">Sistemas</span><b>✦</b><span data-i18n="m6">Automações</span><b>✦</b><span data-i18n="m7">Artes</span><b>✦</b></div>
+      </div>
+    </div>
+
+    <!-- SOBRE -->
+    <section class="sec" id="sobre">
+      <div class="wrap about">
+        <div class="sec__head">
+          <p class="label"><span class="idx">01</span><span data-i18n="sobre.label">Sobre a Astera</span></p>
+          <h2 class="h2" data-i18n-html="sobre.h2">Um estúdio digital <em>independente</em>.</h2>
+        </div>
+        <div class="about__body">
+          <p class="about__lead" data-i18n="sobre.p1">A Astera é um estúdio independente de soluções digitais, 100% online, que atende clientes no Brasil e no exterior.</p>
+          <p data-i18n="sobre.p2">Criamos sites, lojas virtuais, catálogos, identidades visuais, sistemas e artes sob medida, do layout ao código. Cada projeto parte de um design personalizado e tem um objetivo claro: ser uma solução bonita, funcional e que vende.</p>
+          <p data-i18n="sobre.p3">Nada de modelo pronto. A sua marca, o seu público e o seu jeito de vender guiam cada decisão.</p>
+          <p class="about__note" data-i18n="sobre.p4">Fundada por uma profissional formada em Análise e Desenvolvimento de Sistemas, a Astera une olhar de design e base técnica.</p>
+          <dl class="stats">
+            <div><dt data-i18n="st1.t">100% online</dt><dd data-i18n="st1.d">Atendimento por WhatsApp e e-mail</dd></div>
+            <div><dt data-i18n="st2.t">Brasil e exterior</dt><dd data-i18n="st2.d">Projetos em português e inglês</dd></div>
+            <div><dt data-i18n="st3.t">Do layout ao código</dt><dd data-i18n="st3.d">Design e desenvolvimento no mesmo lugar</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="sec sec--dark" id="servicos">
+      <div class="wrap">
+        <div class="sec__head">
+          <p class="label"><span class="idx">02</span><span data-i18n="serv.label">Serviços</span></p>
+          <h2 class="h2" data-i18n-html="serv.h2">Quatro frentes, <em>uma só visão</em>.</h2>
+        </div>
+        <div class="services">
+          <article class="service">
+            <p class="service__n">01</p>
+            <h3 data-i18n="sv1.t">Sites e Lojas</h3>
+            <ul>
+              <li data-i18n="sv1.1">Sites institucionais</li>
+              <li data-i18n="sv1.2">Landing pages</li>
+              <li data-i18n="sv1.3">Portfólios</li>
+              <li data-i18n="sv1.4">Catálogos digitais com pedido pelo WhatsApp</li>
+              <li data-i18n="sv1.5">Lojas virtuais (Nuvemshop ou código)</li>
+              <li data-i18n="sv1.6">Redesign de sites</li>
+              <li data-i18n="sv1.7">Sites bilíngues</li>
+              <li data-i18n="sv1.8">Domínio próprio</li>
+            </ul>
+          </article>
+          <article class="service">
+            <p class="service__n">02</p>
+            <h3 data-i18n="sv2.t">Identidade Visual</h3>
+            <ul>
+              <li data-i18n="sv2.1">Logo</li>
+              <li data-i18n="sv2.2">Identidade visual</li>
+              <li data-i18n="sv2.3">Manual de marca</li>
+              <li data-i18n="sv2.4">Kit visual para Instagram</li>
+              <li data-i18n="sv2.5">Link na bio</li>
+            </ul>
+          </article>
+          <article class="service">
+            <p class="service__n">03</p>
+            <h3 data-i18n="sv3.t">Sistemas e Automações</h3>
+            <ul>
+              <li data-i18n="sv3.1">Planilhas de gestão</li>
+              <li data-i18n="sv3.2">Catálogo ligado a planilha Google</li>
+              <li data-i18n="sv3.3">Sistemas de agendamento</li>
+              <li data-i18n="sv3.4">Automações</li>
+              <li data-i18n="sv3.5">Sistemas sob medida</li>
+              <li data-i18n="sv3.6">Pagamentos online</li>
+            </ul>
+          </article>
+          <article class="service">
+            <p class="service__n">04</p>
+            <h3 data-i18n="sv4.t">Design e Artes</h3>
+            <ul>
+              <li data-i18n="sv4.1">Artes para redes sociais</li>
+              <li data-i18n="sv4.2">Pacotes de artes</li>
+              <li data-i18n="sv4.3">Catálogos de campanha</li>
+              <li data-i18n="sv4.4">Apresentações comerciais</li>
+            </ul>
+          </article>
+        </div>
+        <div class="support">
+          <p class="support__t" data-i18n="sup.t">Planos de suporte mensal</p>
+          <p class="support__d" data-i18n="sup.d">Depois que o projeto vai ao ar, a Astera pode cuidar da manutenção e das atualizações do seu site, loja ou catálogo todo mês.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section class="sec" id="projetos">
+      <div class="wrap">
+        <div class="sec__head">
+          <p class="label"><span class="idx">03</span><span data-i18n="proj.label">Projetos</span></p>
+          <h2 class="h2" data-i18n-html="proj.h2">Projetos <em>entregues</em>.</h2>
+        </div>
+        <div class="cases">
+          <article class="case">
+            <a class="case__shot" href="https://juliaaragaocloset.com.br" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <span class="case__bar"><i></i><i></i><i></i><span>juliaaragaocloset.com.br</span></span>
+              <img src="img/case-julia.jpg" width="1200" height="750" loading="lazy" alt="" />
+            </a>
+            <div class="case__body">
+              <p class="case__type" data-i18n="c1.type">Loja virtual · Moda feminina</p>
+              <h3>Júlia Aragão Closet</h3>
+              <p class="case__desc" data-i18n="c1.desc">Loja virtual completa, com pagamento online, cálculo de frete e política de trocas.</p>
+              <a class="btn btn--sm" href="https://juliaaragaocloset.com.br" target="_blank" rel="noopener"><span data-i18n="case.cta">Ver o site ↗</span><span class="sr" data-i18n="a.newtab">(abre em nova aba)</span></a>
+            </div>
+          </article>
+          <article class="case">
+            <a class="case__shot" href="https://surya-catalogo.pages.dev/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <span class="case__bar"><i></i><i></i><i></i><span>surya-catalogo.pages.dev</span></span>
+              <img src="img/case-surya.jpg" width="1200" height="750" loading="lazy" alt="" />
+            </a>
+            <div class="case__body">
+              <p class="case__type" data-i18n="c2.type">Catálogo digital · Moda boho e cosméticos naturais</p>
+              <h3>Surya Studio</h3>
+              <p class="case__desc" data-i18n="c2.desc">Catálogo digital com filtros, pedido pelo WhatsApp e planilha que a própria cliente atualiza.</p>
+              <a class="btn btn--sm" href="https://surya-catalogo.pages.dev/" target="_blank" rel="noopener"><span data-i18n="case.cta">Ver o site ↗</span><span class="sr" data-i18n="a.newtab">(abre em nova aba)</span></a>
+            </div>
+          </article>
+          <article class="case">
+            <a class="case__shot" href="https://lartkmcake.co.uk/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <span class="case__bar"><i></i><i></i><i></i><span>lartkmcake.co.uk</span></span>
+              <img src="img/case-lart.jpg" width="1200" height="750" loading="lazy" alt="" />
+            </a>
+            <div class="case__body">
+              <p class="case__type" data-i18n="c3.type">Site bilíngue · Ateliê de bolos artísticos (Reino Unido)</p>
+              <h3>L'Art KM Cake</h3>
+              <p class="case__desc" data-i18n="c3.desc">Site em português e inglês, com encomenda pelo WhatsApp e domínio próprio.</p>
+              <a class="btn btn--sm" href="https://lartkmcake.co.uk/" target="_blank" rel="noopener"><span data-i18n="case.cta">Ver o site ↗</span><span class="sr" data-i18n="a.newtab">(abre em nova aba)</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESSO -->
+    <section class="sec sec--gray" id="processo">
+      <div class="wrap">
+        <div class="sec__head">
+          <p class="label"><span class="idx">04</span><span data-i18n="proc.label">Processo</span></p>
+          <h2 class="h2" data-i18n-html="proc.h2">Do primeiro contato ao projeto <em>no ar</em>.</h2>
+        </div>
+        <ol class="steps">
+          <li><b>01</b><strong data-i18n="p1.t">Conversa</strong><span data-i18n="p1.d">Entendemos o seu negócio, o seu público e o que você precisa.</span></li>
+          <li><b>02</b><strong data-i18n="p2.t">Prévia e proposta</strong><span data-i18n="p2.d">Quando faz sentido, você vê uma prévia antes de fechar e recebe escopo, prazo e investimento.</span></li>
+          <li><b>03</b><strong data-i18n="p3.t">Criação</strong><span data-i18n="p3.d">Design e desenvolvimento sob medida para a sua marca.</span></li>
+          <li><b>04</b><strong data-i18n="p4.t">Ajustes</strong><span data-i18n="p4.d">Refinamos os detalhes combinados na proposta.</span></li>
+          <li><b>05</b><strong data-i18n="p5.t">Publicação e suporte</strong><span data-i18n="p5.d">Colocamos no ar e seguimos por perto para tirar dúvidas.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ATENDIMENTO -->
+    <section class="sec" id="atendimento">
+      <div class="wrap policy">
+        <div class="sec__head">
+          <p class="label"><span class="idx">05</span><span data-i18n="pol.label">Atendimento</span></p>
+          <h2 class="h2" data-i18n-html="pol.h2">Como funciona o atendimento <em>pelo WhatsApp</em>.</h2>
+          <p class="sec__sub" data-i18n="pol.sub">Um processo simples e transparente, do primeiro “olá” à entrega.</p>
+          <a class="btn btn--solid" data-wa href="https://wa.me/5514988033974?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Astera%20%E2%9C%A6" target="_blank" rel="noopener" data-i18n="pol.cta">Chamar no WhatsApp</a>
+        </div>
+        <ol class="policy__list">
+          <li><b>1</b><span data-i18n="pol.1">Você manda uma mensagem contando sobre o seu negócio e o que precisa.</span></li>
+          <li><b>2</b><span data-i18n="pol.2">Respondemos em até 1 dia útil.</span></li>
+          <li><b>3</b><span data-i18n="pol.3">Entendemos o seu projeto e, quando faz sentido, enviamos uma prévia gratuita antes de fechar.</span></li>
+          <li><b>4</b><span data-i18n="pol.4">Enviamos a proposta com escopo, prazo e investimento.</span></li>
+          <li><b>5</b><span data-i18n="pol.5">Pagamento em duas partes: entrada para iniciar e o restante na entrega.</span></li>
+          <li><b>6</b><span data-i18n="pol.6">Ajustes combinados na proposta, publicação e suporte.</span></li>
+          <li class="policy__note"><b>✦</b><span data-i18n="pol.7">Atendimento só online, por WhatsApp e e-mail. Não fazemos ligações sem agendamento.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FERRAMENTAS -->
+    <div class="tools">
+      <div class="wrap tools__in">
+        <p class="tools__t" data-i18n="tools.t">Ferramentas</p>
+        <ul><li>Figma</li><li>Canva</li><li>Photoshop</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>Nuvemshop</li><li>Google Sheets</li><li>Git &amp; GitHub</li></ul>
+      </div>
+    </div>
+
+    <!-- DEPOIMENTOS -->
+    <section class="sec sec--gray" id="depoimentos">
+      <div class="wrap">
+        <div class="sec__head">
+          <p class="label"><span class="idx">06</span><span data-i18n="dep.label">Depoimentos</span></p>
+          <h2 class="h2" data-i18n-html="dep.h2">O que dizem <em>os nossos clientes</em>.</h2>
+        </div>
+        <div class="quotes">
+          <figure class="quote"><blockquote data-i18n="q1">“Que perfeitooooo! Eu ameii! E se eu te falar que ficou do jeito que imaginei, com tons de rosas e delicadinhoo.”</blockquote><figcaption data-i18n="dep.who">Cliente Astera</figcaption></figure>
+          <figure class="quote"><blockquote data-i18n="q2">“Trabalho impecável, muito atenciosa e profissional. Recomendo demais!”</blockquote><figcaption data-i18n="dep.who">Cliente Astera</figcaption></figure>
+          <figure class="quote"><blockquote data-i18n="q3">“Superou todas as minhas expectativas! Tudo ficou lindo e organizado.”</blockquote><figcaption data-i18n="dep.who">Cliente Astera</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARCERIAS -->
+    <section class="sec" id="parcerias">
+      <div class="wrap partner">
+        <div class="sec__head">
+          <p class="label"><span class="idx">07</span><span data-i18n="par.label">Parcerias e empresas</span></p>
+          <h2 class="h2" data-i18n-html="par.h2">Vamos construir <em>juntos</em>?</h2>
+          <p class="sec__sub" data-i18n="par.sub">Agências, empresas, imprensa e parceiros: preencha o formulário e ele abre no seu e-mail com a mensagem pronta para enviar.</p>
+          <p class="partner__mail"><span data-i18n="par.direct">Ou escreva direto para</span><br /><a href="mailto:suport0astera.store@gmail.com">suport0astera.store@gmail.com</a></p>
+        </div>
+        <form class="form" id="partnerForm" novalidate>
+          <div class="field">
+            <label for="f-nome" data-i18n="f.nome">Nome</label>
+            <input id="f-nome" name="nome" type="text" autocomplete="name" required data-i18n-attr="placeholder:f.nome.ph" placeholder="Seu nome" />
+          </div>
+          <div class="field">
+            <label for="f-empresa" data-i18n="f.empresa">Empresa</label>
+            <input id="f-empresa" name="empresa" type="text" autocomplete="organization" data-i18n-attr="placeholder:f.empresa.ph" placeholder="Nome da empresa" />
+          </div>
+          <div class="field">
+            <label for="f-email" data-i18n="f.email">E-mail</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required data-i18n-attr="placeholder:f.email.ph" placeholder="voce@empresa.com" />
+          </div>
+          <div class="field">
+            <label for="f-tipo" data-i18n="f.tipo">Tipo de contato</label>
+            <div class="select">
+              <select id="f-tipo" name="tipo">
+                <option value="parceria" data-i18n="f.t1">Parceria</option>
+                <option value="projeto" data-i18n="f.t2">Projeto para empresa</option>
+                <option value="imprensa" data-i18n="f.t3">Imprensa</option>
+                <option value="outro" data-i18n="f.t4">Outro</option>
+              </select>
+            </div>
+          </div>
+          <div class="field field--full">
+            <label for="f-msg" data-i18n="f.msg">Mensagem</label>
+            <textarea id="f-msg" name="mensagem" rows="5" required data-i18n-attr="placeholder:f.msg.ph" placeholder="Conte um pouco sobre a proposta"></textarea>
+          </div>
+          <div class="field--full form__foot">
+            <button class="btn btn--solid" type="submit" data-i18n="f.send">Enviar por e-mail</button>
+            <p class="form__hint" id="formHint" aria-live="polite" data-i18n="f.hint">O envio abre o seu aplicativo de e-mail.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="sec sec--dark contact" id="contato">
+      <div class="wrap">
+        <p class="label"><span class="idx">08</span><span data-i18n="cont.label">Contato</span></p>
+        <h2 class="contact__h" data-i18n-html="cont.h2">Vamos tirar o seu projeto <em>do papel</em>?</h2>
+        <p class="contact__p" data-i18n="cont.p">Conte sobre o seu negócio e o que você precisa. Respondemos em até 1 dia útil.</p>
+        <div class="btns">
+          <a class="btn btn--solid" data-wa href="https://wa.me/5514988033974?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Astera%20%E2%9C%A6" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn" href="mailto:suport0astera.store@gmail.com" data-i18n="cont.email">E-mail</a>
+          <a class="btn" href="https://instagram.com/astera.cco" target="_blank" rel="noopener">Instagram @astera.cco</a>
+        </div>
+        <ul class="contact__list">
+          <li><span data-i18n="cont.l1">WhatsApp</span><a data-wa href="https://wa.me/5514988033974?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Astera%20%E2%9C%A6" target="_blank" rel="noopener">+55 14 98803-3974</a></li>
+          <li><span data-i18n="cont.l2">E-mail</span><a href="mailto:suport0astera.store@gmail.com">suport0astera.store@gmail.com</a></li>
+          <li><span>Instagram</span><a href="https://instagram.com/astera.cco" target="_blank" rel="noopener">@astera.cco</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__in">
+      <p><img src="img/astera-a-branco.png" width="10" height="20" alt="" /> Astera ✦ © 2026 · <span data-i18n="foot">Estúdio de soluções digitais</span></p>
+      <a href="#top" class="foot__top" aria-label="Voltar ao topo" data-i18n-attr="aria-label:a.top">↑</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
 </html>

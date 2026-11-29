@@ -1,0 +1,14 @@
+Astera ✦ Site institucional (GitHub Pages)
+
+COMO PUBLICAR no repositório portfolio-saraa:
+1. No GitHub, apague do repositório os arquivos antigos: style.css, script.js, sara-pb.jpg, lart-km-cake.jpg e astera-a.png (eles foram substituídos e a foto não deve ficar pública).
+2. Envie (Add file > Upload files) o conteúdo desta pasta: index.html e as pastas css, js e img. O index.html precisa ficar na raiz do repositório.
+3. Aguarde 1 a 2 minutos e abra https://saramarinho4.github.io/portfolio-saraa/
+
+Estrutura:
+- index.html  → página (texto em português)
+- css/style.css → visual
+- js/script.js → idiomas PT/EN/ES, menu do celular e formulário de parcerias
+- img/ → logo, favicon, imagem de compartilhamento e prints dos cases
+
+Para editar textos em inglês ou espanhol: js/script.js (blocos "en" e "es").
