@@ -9,6 +9,13 @@ Estrutura:
 - index.html  → página (texto em português)
 - css/style.css → visual
 - js/script.js → idiomas PT/EN/ES, menu do celular e formulário de parcerias
-- img/ → logo, favicon, imagem de compartilhamento e prints dos cases
+- img/ → logo, favicon, imagem de compartilhamento e prints dos 7 projetos (case-*.jpg)
 
 Para editar textos em inglês ou espanhol: js/script.js (blocos "en" e "es").
+
+ATUALIZAÇÃO v2 (29/11/2026):
+- Envie de novo index.html, css/style.css e js/script.js (substituindo) e adicione as imagens novas:
+  img/case-useemys.jpg, img/case-onca.jpg, img/case-vicari.jpg e img/case-golden.jpg.
+- Mudanças: número do WhatsApp não aparece mais escrito (só os botões); "A" do topo menor no celular;
+  7 projetos com filtro (Todos / Lojas / Catálogos / Sites) e carrossel no celular;
+  ferramentas e tecnologias agrupadas em Design / Desenvolvimento / Plataformas e dados.

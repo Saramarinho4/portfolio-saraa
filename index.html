@@ -170,8 +170,14 @@
           <p class="label"><span class="idx">03</span><span data-i18n="proj.label">Projetos</span></p>
           <h2 class="h2" data-i18n-html="proj.h2">Projetos <em>entregues</em>.</h2>
         </div>
-        <div class="cases">
-          <article class="case">
+        <div class="filters" role="group" aria-label="Filtrar projetos" data-i18n-attr="aria-label:a.filter">
+          <button type="button" data-filter="all" aria-pressed="true" data-i18n="fl.all">Todos</button>
+          <button type="button" data-filter="lojas" aria-pressed="false" data-i18n="fl.lojas">Lojas</button>
+          <button type="button" data-filter="catalogos" aria-pressed="false" data-i18n="fl.catalogos">Catálogos</button>
+          <button type="button" data-filter="sites" aria-pressed="false" data-i18n="fl.sites">Sites</button>
+        </div>
+        <div class="cases" id="cases">
+          <article class="case" data-cat="lojas">
             <a class="case__shot" href="https://juliaaragaocloset.com.br" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
               <span class="case__bar"><i></i><i></i><i></i><span>juliaaragaocloset.com.br</span></span>
               <img src="img/case-julia.jpg" width="1200" height="750" loading="lazy" alt="" />
@@ -183,7 +189,19 @@
               <a class="btn btn--sm" href="https://juliaaragaocloset.com.br" target="_blank" rel="noopener"><span data-i18n="case.cta">Ver o site ↗</span><span class="sr" data-i18n="a.newtab">(abre em nova aba)</span></a>
             </div>
           </article>
-          <article class="case">
+          <article class="case" data-cat="lojas">
+            <a class="case__shot" href="https://use-emys.pages.dev" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <span class="case__bar"><i></i><i></i><i></i><span>use-emys.pages.dev</span></span>
+              <img src="img/case-useemys.jpg" width="1200" height="750" loading="lazy" alt="" />
+            </a>
+            <div class="case__body">
+              <p class="case__type" data-i18n="c4.type">Loja virtual · Moda jovem</p>
+              <h3>Use Emy's</h3>
+              <p class="case__desc" data-i18n="c4.desc">Loja virtual com carrinho, cálculo de frete e pagamento online pelo Mercado Pago.</p>
+              <a class="btn btn--sm" href="https://use-emys.pages.dev" target="_blank" rel="noopener"><span data-i18n="case.cta">Ver o site ↗</span><span class="sr" data-i18n="a.newtab">(abre em nova aba)</span></a>
+            </div>
+          </article>
+          <article class="case" data-cat="catalogos">
             <a class="case__shot" href="https://surya-catalogo.pages.dev/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
               <span class="case__bar"><i></i><i></i><i></i><span>surya-catalogo.pages.dev</span></span>
               <img src="img/case-surya.jpg" width="1200" height="750" loading="lazy" alt="" />
@@ -195,7 +213,31 @@
               <a class="btn btn--sm" href="https://surya-catalogo.pages.dev/" target="_blank" rel="noopener"><span data-i18n="case.cta">Ver o site ↗</span><span class="sr" data-i18n="a.newtab">(abre em nova aba)</span></a>
             </div>
           </article>
-          <article class="case">
+          <article class="case" data-cat="lojas">
+            <a class="case__shot" href="https://oncapintada18.lojavirtualnuvem.com.br" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <span class="case__bar"><i></i><i></i><i></i><span>oncapintada18.lojavirtualnuvem.com.br</span></span>
+              <img src="img/case-onca.jpg" width="1200" height="750" loading="lazy" alt="" />
+            </a>
+            <div class="case__body">
+              <p class="case__type" data-i18n="c5.type">Loja virtual Nuvemshop · Moda feminina</p>
+              <h3>Onça Pintada</h3>
+              <p class="case__desc" data-i18n="c5.desc">Montagem da loja na Nuvemshop, com tema personalizado e cadastro dos produtos.</p>
+              <a class="btn btn--sm" href="https://oncapintada18.lojavirtualnuvem.com.br" target="_blank" rel="noopener"><span data-i18n="case.cta">Ver o site ↗</span><span class="sr" data-i18n="a.newtab">(abre em nova aba)</span></a>
+            </div>
+          </article>
+          <article class="case" data-cat="sites">
+            <a class="case__shot" href="https://www.vicaripersonalizados.com.br" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <span class="case__bar"><i></i><i></i><i></i><span>vicaripersonalizados.com.br</span></span>
+              <img src="img/case-vicari.jpg" width="1200" height="750" loading="lazy" alt="" />
+            </a>
+            <div class="case__body">
+              <p class="case__type" data-i18n="c6.type">Site com catálogo · Chinelos bordados à mão</p>
+              <h3>Vicari Personalizados</h3>
+              <p class="case__desc" data-i18n="c6.desc">Site com catálogo, pedido pelo WhatsApp, pagamento online e domínio próprio.</p>
+              <a class="btn btn--sm" href="https://www.vicaripersonalizados.com.br" target="_blank" rel="noopener"><span data-i18n="case.cta">Ver o site ↗</span><span class="sr" data-i18n="a.newtab">(abre em nova aba)</span></a>
+            </div>
+          </article>
+          <article class="case" data-cat="sites">
             <a class="case__shot" href="https://lartkmcake.co.uk/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
               <span class="case__bar"><i></i><i></i><i></i><span>lartkmcake.co.uk</span></span>
               <img src="img/case-lart.jpg" width="1200" height="750" loading="lazy" alt="" />
@@ -207,6 +249,22 @@
               <a class="btn btn--sm" href="https://lartkmcake.co.uk/" target="_blank" rel="noopener"><span data-i18n="case.cta">Ver o site ↗</span><span class="sr" data-i18n="a.newtab">(abre em nova aba)</span></a>
             </div>
           </article>
+          <article class="case" data-cat="catalogos">
+            <a class="case__shot" href="https://astera-sites.my.canva.site/golden-am-rah" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <span class="case__bar"><i></i><i></i><i></i><span>astera-sites.my.canva.site</span></span>
+              <img src="img/case-golden.jpg" width="1200" height="750" loading="lazy" alt="" />
+            </a>
+            <div class="case__body">
+              <p class="case__type" data-i18n="c7.type">Catálogo digital · Perfumes e cremes</p>
+              <h3>Golden Amirah</h3>
+              <p class="case__desc" data-i18n="c7.desc">Catálogo digital de perfumes e cremes, com pedido pelo WhatsApp.</p>
+              <a class="btn btn--sm" href="https://astera-sites.my.canva.site/golden-am-rah" target="_blank" rel="noopener"><span data-i18n="case.cta">Ver o site ↗</span><span class="sr" data-i18n="a.newtab">(abre em nova aba)</span></a>
+            </div>
+          </article>
+        </div>
+        <div class="cases__nav" aria-hidden="true">
+          <span class="cases__hint" data-i18n="case.swipe">Deslize para ver mais</span>
+          <span class="cases__count"><b id="caseNow">1</b> / <span id="caseTotal">7</span></span>
         </div>
       </div>
     </section>
@@ -252,8 +310,12 @@
     <!-- FERRAMENTAS -->
     <div class="tools">
       <div class="wrap tools__in">
-        <p class="tools__t" data-i18n="tools.t">Ferramentas</p>
-        <ul><li>Figma</li><li>Canva</li><li>Photoshop</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>Nuvemshop</li><li>Google Sheets</li><li>Git &amp; GitHub</li></ul>
+        <p class="tools__t" data-i18n="tools.t">Ferramentas e tecnologias</p>
+        <div class="tools__groups">
+          <div class="tools__g"><p class="tools__gt" data-i18n="tools.g1">Design</p><ul><li>Figma</li><li>Figma Dev Mode</li><li>Canva</li><li>Photoshop</li><li>CapCut</li></ul></div>
+          <div class="tools__g"><p class="tools__gt" data-i18n="tools.g2">Desenvolvimento</p><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li><li>Node.js</li><li>Express.js</li><li>Python</li><li>Java</li><li>SQL</li><li>Git &amp; GitHub</li><li>VS Code</li></ul></div>
+          <div class="tools__g"><p class="tools__gt" data-i18n="tools.g3">Plataformas e dados</p><ul><li>Nuvemshop</li><li>WordPress</li><li>GitHub Pages</li><li>Google Sheets</li><li>Google Analytics 4</li><li>Make</li><li>SEO</li></ul></div>
+        </div>
       </div>
     </div>
 
@@ -329,7 +391,6 @@
           <a class="btn" href="https://instagram.com/astera.cco" target="_blank" rel="noopener">Instagram @astera.cco</a>
         </div>
         <ul class="contact__list">
-          <li><span data-i18n="cont.l1">WhatsApp</span><a data-wa href="https://wa.me/5514988033974?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Astera%20%E2%9C%A6" target="_blank" rel="noopener">+55 14 98803-3974</a></li>
           <li><span data-i18n="cont.l2">E-mail</span><a href="mailto:suport0astera.store@gmail.com">suport0astera.store@gmail.com</a></li>
           <li><span>Instagram</span><a href="https://instagram.com/astera.cco" target="_blank" rel="noopener">@astera.cco</a></li>
         </ul>
