@@ -72,6 +72,12 @@
       "c1.type": "Online store · Women's fashion", "c1.desc": "A complete online store with online payments, shipping calculation and an exchange policy.",
       "c2.type": "Digital catalog · Boho fashion & natural cosmetics", "c2.desc": "A digital catalog with filters, WhatsApp ordering and a spreadsheet the client updates herself.",
       "c3.type": "Bilingual website · Artistic cake atelier (UK)", "c3.desc": "A Portuguese and English website with WhatsApp ordering and a custom domain.",
+      "c4.type": "Online store · Young fashion", "c4.desc": "An online store with a cart, shipping calculation and online payments via Mercado Pago.",
+      "c5.type": "Nuvemshop online store · Women's fashion", "c5.desc": "Store setup on Nuvemshop, with a custom theme and product listings.",
+      "c6.type": "Website with catalog · Hand-embroidered flip-flops", "c6.desc": "A website with a catalog, WhatsApp ordering, online payments and a custom domain.",
+      "c7.type": "Digital catalog · Perfumes & creams", "c7.desc": "A digital catalog of perfumes and creams with WhatsApp ordering.",
+      "a.filter": "Filter projects", "fl.all": "All", "fl.lojas": "Stores", "fl.catalogos": "Catalogs", "fl.sites": "Websites",
+      "case.swipe": "Swipe to see more",
       "case.cta": "Visit the site ↗",
       "proc.label": "Process", "proc.h2": "From first contact to <em>launch</em>.",
       "p1.t": "Conversation", "p1.d": "We get to know your business, your audience and what you need.",
@@ -88,7 +94,7 @@
       "pol.5": "Payment in two parts: a deposit to get started and the balance on delivery.",
       "pol.6": "Adjustments agreed in the proposal, launch and support.",
       "pol.7": "Online service only, via WhatsApp and email. We don't take unscheduled calls.",
-      "tools.t": "Tools",
+      "tools.t": "Tools & technologies", "tools.g1": "Design", "tools.g2": "Development", "tools.g3": "Platforms & data",
       "dep.label": "Testimonials", "dep.h2": "What <em>our clients</em> say.",
       "q1": "“Sooo perfect! I loved it! It turned out exactly the way I imagined, with shades of pink and so delicate.”",
       "q2": "“Flawless work, very attentive and professional. Highly recommended!”",
@@ -133,6 +139,12 @@
       "c1.type": "Tienda online · Moda femenina", "c1.desc": "Tienda online completa, con pago online, cálculo de envío y política de cambios.",
       "c2.type": "Catálogo digital · Moda boho y cosmética natural", "c2.desc": "Catálogo digital con filtros, pedido por WhatsApp y una hoja de cálculo que la propia clienta actualiza.",
       "c3.type": "Sitio bilingüe · Taller de pasteles artísticos (Reino Unido)", "c3.desc": "Sitio en portugués e inglés, con pedidos por WhatsApp y dominio propio.",
+      "c4.type": "Tienda online · Moda joven", "c4.desc": "Tienda online con carrito, cálculo de envío y pago online con Mercado Pago.",
+      "c5.type": "Tienda online en Nuvemshop · Moda femenina", "c5.desc": "Montaje de la tienda en Nuvemshop, con tema personalizado y carga de productos.",
+      "c6.type": "Sitio con catálogo · Chanclas bordadas a mano", "c6.desc": "Sitio con catálogo, pedidos por WhatsApp, pago online y dominio propio.",
+      "c7.type": "Catálogo digital · Perfumes y cremas", "c7.desc": "Catálogo digital de perfumes y cremas con pedidos por WhatsApp.",
+      "a.filter": "Filtrar proyectos", "fl.all": "Todos", "fl.lojas": "Tiendas", "fl.catalogos": "Catálogos", "fl.sites": "Sitios",
+      "case.swipe": "Desliza para ver más",
       "case.cta": "Ver el sitio ↗",
       "proc.label": "Proceso", "proc.h2": "Del primer contacto al proyecto <em>publicado</em>.",
       "p1.t": "Conversación", "p1.d": "Conocemos tu negocio, tu público y lo que necesitas.",
@@ -149,7 +161,7 @@
       "pol.5": "Pago en dos partes: un anticipo para empezar y el resto en la entrega.",
       "pol.6": "Ajustes acordados en la propuesta, publicación y soporte.",
       "pol.7": "Atención solo online, por WhatsApp y correo. No hacemos llamadas sin cita previa.",
-      "tools.t": "Herramientas",
+      "tools.t": "Herramientas y tecnologías", "tools.g1": "Diseño", "tools.g2": "Desarrollo", "tools.g3": "Plataformas y datos",
       "dep.label": "Testimonios", "dep.h2": "Lo que dicen <em>nuestros clientes</em>.",
       "q1": "“¡Qué perfectooo! ¡Me encantó! Quedó tal como lo imaginé, con tonos rosados y muy delicado.”",
       "q2": "“Un trabajo impecable, muy atenta y profesional. ¡Lo recomiendo muchísimo!”",
@@ -252,8 +264,35 @@
     });
   }
 
+  // Projetos: filtro e contador do carrossel (celular)
+  var cases = document.getElementById("cases");
+  var now = document.getElementById("caseNow"), total = document.getElementById("caseTotal");
+  function visibleCases() { return Array.prototype.filter.call(cases.querySelectorAll(".case"), function (c) { return !c.hidden; }); }
+  function updateCount() {
+    if (!cases || !now) return;
+    var list = visibleCases(), left = cases.getBoundingClientRect().left, idx = 0, best = Infinity;
+    list.forEach(function (c, i) { var d = Math.abs(c.getBoundingClientRect().left - left - parseFloat(getComputedStyle(cases).paddingLeft || 0)); if (d < best) { best = d; idx = i; } });
+    if (cases.scrollLeft + cases.clientWidth >= cases.scrollWidth - 4) idx = list.length - 1;
+    now.textContent = String(list.length ? idx + 1 : 0); total.textContent = String(list.length);
+  }
+  if (cases) {
+    var raf = 0;
+    cases.addEventListener("scroll", function () { cancelAnimationFrame(raf); raf = requestAnimationFrame(updateCount); }, { passive: true });
+    window.addEventListener("resize", updateCount);
+    each(".filters button", function (b) {
+      b.addEventListener("click", function () {
+        var f = b.getAttribute("data-filter");
+        each(".filters button", function (o) { o.setAttribute("aria-pressed", String(o === b)); });
+        each("#cases .case", function (c) { c.hidden = f !== "all" && c.getAttribute("data-cat") !== f; });
+        cases.classList.toggle("is-filtered", f !== "all");
+        cases.scrollLeft = 0; updateCount();
+      });
+    });
+    updateCount();
+  }
+
   // Animação ao rolar
-  var targets = document.querySelectorAll(".sec__head, .about__body, .service, .case, .steps li, .policy__list, .quote, .form, .contact__list");
+  var targets = document.querySelectorAll(".sec__head, .about__body, .service, .cases, .steps li, .policy__list, .quote, .form, .contact__list");
   if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("is-in"); io.unobserve(en.target); } });
